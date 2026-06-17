@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royals Beauty | Luxury Skincare</title>
+    <!-- Google Fonts & FontAwesome Icons for Social Media -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Connecting the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER WITH LOGO AND STYLISH NAME -->
+    <header>
+        <div class="brand-logo">RB</div>
+        <h1 class="brand-name">ROYALS BEAUTY</h1>
+        <p class="brand-tagline">Define Your Elegance</p>
+    </header>
+
+    <!-- HERO INTRO -->
+    <section class="hero">
+        <h2>The Royal Touch Your Skin Deserves</h2>
+        <p>Infused with premium ingredients to reveal your natural, radiant glow.</p>
+    </section>
+
+    <!-- SORT & FILTER CONTROLS -->
+    <div class="filter-container">
+        <label for="priceSort">Sort By Price:</label>
+        <select id="priceSort" onchange="sortProducts()">
+            <option value="featured">Featured</option>
+            <option value="lowToHigh">Low to High</option>
+            <option value="highToLow">High to Low</option>
+        </select>
+    </div>
+
+    <!-- PRODUCTS SECTION -->
+    <main class="container">
+        <!-- Added id="productGrid" so JavaScript can locate it -->
+        <div class="product-grid" id="productGrid">
+
+            <!-- Product 1 -->
+            <div class="product-card" data-price="45.00" data-index="1">
+                <span class="luxury-badge">Best Seller</span>
+                <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=500" alt="Royal Glow Day Cream" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Royal Glow Day Cream</h3>
+                    <p class="product-description">Deep hydration and sun protection formula for a flawless, bright day time complexion.</p>
+                    <div class="product-price">Rs.1,999</div>
+                    <button class="btn-buy" onclick="addToCart('Royal Glow Day Cream')">Add To Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-price="55.00" data-index="2">
+                <span class="luxury-badge">Luxury</span>
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500" alt="Midnight Repair Elixir" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Midnight Repair Cream</h3>
+                    <p class="product-description">An advanced overnight cell renewal cream that erases fatigue and fine lines while you rest.</p>
+                    <div class="product-price">Rs.2,999</div>
+                    <button class="btn-buy" onclick="addToCart('Midnight Repair Cream')">Add To Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-price="65.00" data-index="3">
+                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=500" alt="Golden Hydra-Gel" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Gold Hydra Gel</h3>
+                    <p class="product-description">Infused with 24K gold particles to restore absolute firmness and maximum moisture retention.</p>
+                    <div class="product-price">Rs.4,999</div>
+                    <button class="btn-buy" onclick="addToCart('Gold Hydra Gel')">Add To Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-price="38.00" data-index="4">
+                <span class="luxury-badge">New</span>
+                <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?q=80&w=500" alt="Velvet Matte Mattifying Cream" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Velvet Matte Cream</h3>
+                    <p class="product-description">A lightweight, oil-controlling cream that gives a beautiful, smooth, feather-light matte finish.</p>
+                    <div class="product-price">Rs.3,999</div>
+                    <button class="btn-buy" onclick="addToCart('Velvet Matte Cream')">Add To Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-price="42.00" data-index="5">
+                <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?q=80&w=500" alt="Radiant Eye Contour Cream" class="product-image">
+                <div class="product-info">
+                    <h3 class="product-title">Radiant Eye Cream</h3>
+                    <p class="product-description">Specially designed to target dark circles, minimize puffiness, and brighten the delicate eye area.</p>
+                    <div class="product-price">Rs.2,999</div>
+                    <button class="btn-buy" onclick="addToCart('Radiant Eye Cream')">Add To Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER WITH SOCIAL LINKS -->
+    <footer>
+        <div class="social-links">
+            <!-- Replace with your actual username/number links -->
+            <a href="https://wa.me/92+333 556 6119" target="_blank" class="social-icon whatsapp" title="Chat on WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com/k41fm1r2a" target="_blank" class="social-icon instagram" title="Follow on Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+        <p>&copy; 2026 ROYALS BEAUTY. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Connecting the external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

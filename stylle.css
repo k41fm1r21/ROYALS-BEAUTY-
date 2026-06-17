@@ -1,0 +1,74 @@
+/* Keep all your previous CSS styles here, and append/add these new ones below: */
+
+/* --- SORT FILTER BAR --- */
+.filter-container {
+    max-width: 1200px;
+    margin: 30px auto 10px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.filter-container label {
+    margin-right: 10px;
+    color: #0b1325;
+}
+
+.filter-container select {
+    padding: 8px 15px;
+    border: 1px solid #d4af37;
+    background-color: #ffffff;
+    color: #0b1325;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.filter-container select:hover {
+    background-color: #0b1325;
+    color: #ffffff;
+}
+
+/* --- SOCIAL MEDIA FOOTER STYLES --- */
+.social-links {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon {
+    font-size: 1.5rem;
+    color: #ffffff;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Specific Brand Hover Effects */
+.social-icon.whatsapp:hover {
+    background-color: #25D366;
+    border-color: #25D366;
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+.social-icon.instagram:hover {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    border-color: transparent;
+    color: #ffffff;
+    transform: scale(1.1);
+}
